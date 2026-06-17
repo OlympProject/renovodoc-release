@@ -185,7 +185,9 @@ RenovoDoc is an individual software, developed for a couple who wanted to renova
 
 In the conversation with the customer, the app was described in one line:
 
-> *Eine App wo man Projekte Anlegen kann mit Räumen in denen man Todos und Photos für die Räume hinterlegen kann, am besten mit Sync für zusammenarbeit, und einer Report Funktion damit wir für Externe reports über Kosten und Zustand erstellen können.*
+> *Original German: Eine App wo man Projekte Anlegen kann mit Räumen in denen man Todos und Photos für die Räume hinterlegen kann, am besten mit Sync für zusammenarbeit, und einer Report Funktion damit wir für Externe reports über Kosten und Zustand erstellen können.*
+
+> *Translation English: An app for creating projects with rooms where to-dos and photos can be stored—ideally with synchronization for collaboration—and a reporting function that allows us to generate reports on costs and status for external parties.*
 
 ### Additional features developed for this software
 
