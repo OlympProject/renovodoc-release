@@ -28,6 +28,10 @@ Managing a renovation usually means scattered spreadsheets, photo folders, chat 
 - Back up and sync project data via Google Drive.
 - Keep all data on your own device and storage — no mandatory cloud account.
 
+## Individual Software
+
+RenovoDoc is an individual app, developed for **Jessica und David** to manage their house renovation project. More details in the [Individual Software Development](#individual-software-development) section.
+
 ## Core Features
 
 ### Project Management
@@ -93,11 +97,13 @@ RenovoDoc can run in Free mode or Pro mode.
 
 | Capability | Free | Pro Lifetime |
 | --- | --- | --- |
-| Projects | Limited | Unlimited |
-| Rooms and todos | Included | Included |
+| Projects | Limited (2 projects) | Unlimited |
+| Rooms and Todos | Included | Included |
 | Photo documentation | Included | Included |
-| PDF report generation | Limited | Full reports with all sections |
-| Material and cost tracking | Limited | Full access |
+| Material and cost tracking | Included | Included |
+| Overview Todos | Not Included | Included |
+| Overview Materials & Bills | Not Included | Included |
+| PDF report generation | Not Included | Included |
 | Google Drive sync | Not included | Included |
 | Offline Pro use after activation | Not applicable | Supported with locally stored signed license |
 
@@ -170,3 +176,33 @@ RenovoDoc is proprietary software. This repository contains binary releases and 
 Use of the software is governed by the [RenovoDoc EULA](https://github.com/OlympProject/renovodoc-release/blob/main/EULA.md).
 
 Copyright (c) 2026 OlympStack. All rights reserved.
+
+---
+
+## Individual Software Development
+
+RenovoDoc is an individual software, developed for a couple who wanted to renovate their house and needed an easy tool for their project management. They were previously using Trello, but it had too much overhead, was not a perfect fit for their tasks, and the monthly subscription cost was a concern — they preferred to pay a one-time user license per user rather than an ongoing subscription.
+
+In the conversation with the customer, the app was described in one line:
+
+> *Eine App wo man Projekte Anlegen kann mit Räumen in denen man Todos und Photos für die Räume hinterlegen kann, am besten mit Sync für zusammenarbeit, und einer Report Funktion damit wir für Externe reports über Kosten und Zustand erstellen können.*
+
+### Additional features developed for this software
+
+The following features were additionally implemented beyond what was explicitly requested, complementing the app and resulting in features the customer was happy with:
+
+- Material and cost tracking functionality
+- Overview screens for Todos and Materials across all projects
+- Kanban functionality for moving and managing todos
+- Detailed and configurable reports — per project, per room, with settings for what to include and export
+- Comment functionality on todos
+
+---
+
+Do you also want individual software, perfectly tailored to your workflow?
+
+Get in touch — we develop your individual software.
+
+**Mail:** contact@olympstack.com  
+**Site:** https://olympstack.com/individual-software-development  
+**Site:** https://olympstack.com
