@@ -30,7 +30,7 @@ Managing a renovation usually means scattered spreadsheets, photo folders, chat 
 
 ## Individual Software
 
-RenovoDoc is the first individually commissioned software we released. It was built for a specific renovation business and covers project documentation, material tracking, PDF report generation and optional Google Drive sync. More details in the [Individual Software Development](#individual-software-development) section.
+RenovoDoc is an individual app, developed for **Jessica und David** to manage their house renovation project. More details in the [Individual Software Development](#individual-software-development) section.
 
 ## Core Features
 
