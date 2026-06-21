@@ -16,6 +16,8 @@ After launching RenovoDoc, the main navigation appears in the bottom bar:
 
 Start with `Projects`. Most other sections work in the context of a specific project and its rooms.
 
+![Projects overview with bottom navigation bar](screenshots/RenovoDocProjectsOverviewLightMode.png)
+
 ## 2. Create A Project
 
 Open `Projects`, then select the `+` button or `New Project`.
@@ -30,6 +32,17 @@ Fill in:
 Save the project. It appears in the project list with a creation date.
 
 To edit a project, open the project menu and choose `Edit`. To delete a project, choose `Delete` — this also removes all rooms, photos, todos, and materials associated with the project.
+
+<table>
+<tr>
+<td><img src="screenshots/RenovoDocNewProjectLightMode.png" width="360"/></td>
+<td><img src="screenshots/RenovoDocNewProjectDarkMode.png" width="360"/></td>
+</tr>
+<tr>
+<td align="center"><em>New project dialog — Light Mode</em></td>
+<td align="center"><em>New project dialog — Dark Mode</em></td>
+</tr>
+</table>
 
 ## 3. Add And Manage Rooms
 
@@ -52,6 +65,28 @@ Common room actions:
 | Edit room | Open room menu, choose `Edit` |
 | Delete room | Open room menu, choose `Delete` |
 
+<table>
+<tr>
+<td><img src="screenshots/RenovoDocEmptyProjectOverviewWithAddRoomButtonLightMode.png" width="360"/></td>
+<td><img src="screenshots/RenovoDocProjectDashboardOverviewRoomsLightMode.png" width="360"/></td>
+</tr>
+<tr>
+<td align="center"><em>Empty project — Add Room button</em></td>
+<td align="center"><em>Project with rooms</em></td>
+</tr>
+</table>
+
+<table>
+<tr>
+<td><img src="screenshots/RenovoDocNewRoomLightMode.png" width="360"/></td>
+<td><img src="screenshots/RenovoDocNewRoomDarkMode.png" width="360"/></td>
+</tr>
+<tr>
+<td align="center"><em>New room dialog — Light Mode</em></td>
+<td align="center"><em>New room dialog — Dark Mode</em></td>
+</tr>
+</table>
+
 ## 4. Document Rooms With Photos
 
 Inside a room, open the `Photos` tab and select `Add Photo`.
@@ -62,6 +97,17 @@ Inside a room, open the `Photos` tab and select `Add Photo`.
 - Photos can be included in PDF reports.
 
 To remove a photo, open the photo menu and select `Delete`.
+
+<table>
+<tr>
+<td><img src="screenshots/RenovoDocPhotosOverviewLightMode.png" width="360"/></td>
+<td><img src="screenshots/RenovoDocPhotosOverviewDarkMode.png" width="360"/></td>
+</tr>
+<tr>
+<td align="center"><em>Photo gallery — Light Mode</em></td>
+<td align="center"><em>Photo gallery — Dark Mode</em></td>
+</tr>
+</table>
 
 ## 5. Manage Todos And Tasks
 
@@ -96,6 +142,39 @@ Open a todo to view its detail screen. Select `Add Comment` to leave a note, dec
 
 Comments are included in the room's PDF report when the `Include Comments` option is selected.
 
+<table>
+<tr>
+<td><img src="screenshots/RenovoDocTodoKanbanBoardLightMode.png" width="360"/></td>
+<td><img src="screenshots/RenovoDocTodoKanbanBoardDarkMode.png" width="360"/></td>
+</tr>
+<tr>
+<td align="center"><em>Kanban board — Light Mode</em></td>
+<td align="center"><em>Kanban board — Dark Mode</em></td>
+</tr>
+</table>
+
+<table>
+<tr>
+<td><img src="screenshots/RenovoDocTodoDetailViewWithPhotosAndCommentsLightMode.png" width="360"/></td>
+<td><img src="screenshots/RenovoDocTodoDetailViewWithPhotosAndCommentsDarkMode.png" width="360"/></td>
+</tr>
+<tr>
+<td align="center"><em>Todo detail with photos and comments — Light Mode</em></td>
+<td align="center"><em>Todo detail with photos and comments — Dark Mode</em></td>
+</tr>
+</table>
+
+<table>
+<tr>
+<td><img src="screenshots/RenovoDocTodoOverviewFilterAndSortLightMode.png" width="360"/></td>
+<td><img src="screenshots/RenovoDocTodoOverviewFilterAndSortDarkMode.png" width="360"/></td>
+</tr>
+<tr>
+<td align="center"><em>Todo overview across all projects — Light Mode</em></td>
+<td align="center"><em>Todo overview across all projects — Dark Mode</em></td>
+</tr>
+</table>
+
 ## 6. Track Materials And Costs
 
 RenovoDoc lets you log material purchases and bills per room.
@@ -125,6 +204,28 @@ From the main sidebar, open `All Materials` to see a cross-project view of all b
 | Sort by date or name | Use the sort dropdown |
 | Show closed bills | Toggle `Show Closed` |
 
+<table>
+<tr>
+<td><img src="screenshots/RenovoDocMaterialsAndBillsRoomViewLightMode.png" width="360"/></td>
+<td><img src="screenshots/RenovoDocMaterialsAndBillsRoomViewDarkMode.png" width="360"/></td>
+</tr>
+<tr>
+<td align="center"><em>Material & Bills — Room view — Light Mode</em></td>
+<td align="center"><em>Material & Bills — Room view — Dark Mode</em></td>
+</tr>
+</table>
+
+<table>
+<tr>
+<td><img src="screenshots/RenovoDocMaterialsAndBillsOverviewFilterAndSortLightMode.png" width="360"/></td>
+<td><img src="screenshots/RenovoDocMaterialsAndBillsOverviewFilterAndSortDarkMode.png" width="360"/></td>
+</tr>
+<tr>
+<td align="center"><em>Materials & Bills overview with filter — Light Mode</em></td>
+<td align="center"><em>Materials & Bills overview with filter — Dark Mode</em></td>
+</tr>
+</table>
+
 ## 7. Generate PDF Reports
 
 Open a project, then select `Reports` or `Generate Report`.
@@ -149,6 +250,17 @@ After selecting options, the report is generated as a PDF. From the preview:
 - **Share**: Share the PDF using the system share dialog.
 
 Generated reports do not require a cloud connection and are available offline.
+
+<table>
+<tr>
+<td><img src="screenshots/RenovoDocGenerateReportFromProjectOrRoomsLightMode.png" width="360"/></td>
+<td><img src="screenshots/RenovoDocGenerateReportFromProjectOrRoomsDarkMode.png" width="360"/></td>
+</tr>
+<tr>
+<td align="center"><em>Report options dialog — Light Mode</em></td>
+<td align="center"><em>Report options dialog — Dark Mode</em></td>
+</tr>
+</table>
 
 ## 8. Google Drive Sync
 
@@ -186,6 +298,17 @@ Sync does not run automatically. Use Push after significant changes and Pull whe
 
 To disconnect Google Drive, open the Sync screen and select `Disconnect`. Saved credentials are removed from the device.
 
+<table>
+<tr>
+<td><img src="screenshots/RenovoDocGoogleDriveSyncConnectedLightMode.png" width="360"/></td>
+<td><img src="screenshots/RenovoDocGoogleDriveSyncConnectedDarkMode.png" width="360"/></td>
+</tr>
+<tr>
+<td align="center"><em>Google Drive Sync connected — Light Mode</em></td>
+<td align="center"><em>Google Drive Sync connected — Dark Mode</em></td>
+</tr>
+</table>
+
 ## 9. Settings
 
 Open `Settings` from the main navigation.
@@ -198,6 +321,17 @@ Open `Settings` from the main navigation.
 | Sync | Configure Google Drive sync |
 | Export / Import | Export or import app configuration |
 | Diagnostics | View app logs for support |
+
+<table>
+<tr>
+<td><img src="screenshots/RenovoDocAppearanceWindowLightMode.png" width="360"/></td>
+<td><img src="screenshots/RenovoDocAppearanceWindowDarkMode.png" width="360"/></td>
+</tr>
+<tr>
+<td align="center"><em>Appearance settings — Light Mode</em></td>
+<td align="center"><em>Appearance settings — Dark Mode</em></td>
+</tr>
+</table>
 
 ## 10. Activation And Licensing
 
@@ -225,6 +359,17 @@ After activation, Pro features remain available offline using the locally stored
 | Offline use after activation | Not applicable | Supported |
 
 To purchase a Pro license, visit https://olympstack.com/renovodoc/pricing.
+
+<table>
+<tr>
+<td><img src="screenshots/RenovoDocActivationWindowWithProPlanLightMode.png" width="360"/></td>
+<td><img src="screenshots/RenovoDocActivationWindowWithProPlanDarkMode.png" width="360"/></td>
+</tr>
+<tr>
+<td align="center"><em>Activation — Pro plan active — Light Mode</em></td>
+<td align="center"><em>Activation — Pro plan active — Dark Mode</em></td>
+</tr>
+</table>
 
 ## 11. Keyboard Shortcuts
 

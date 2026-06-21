@@ -91,6 +91,79 @@ RenovoDoc is an individual app, developed for **Jessica und David** to manage th
 - Manage activation and license from Settings.
 - Export and import app configuration.
 
+## Screenshots
+
+<table>
+<tr>
+<th>Light Mode</th>
+<th>Dark Mode</th>
+</tr>
+<tr>
+<td align="center"><strong>Projects</strong></td>
+<td align="center"><strong>Projects</strong></td>
+</tr>
+<tr>
+<td><img src="screenshots/RenovoDocProjectsOverviewLightMode.png" width="360"/></td>
+<td><img src="screenshots/RenovoDocProjectsOverviewDarkMode.png" width="360"/></td>
+</tr>
+<tr>
+<td align="center"><strong>Project — Rooms Overview</strong></td>
+<td align="center"><strong>Project — Rooms Overview</strong></td>
+</tr>
+<tr>
+<td><img src="screenshots/RenovoDocProjectDashboardOverviewRoomsLightMode.png" width="360"/></td>
+<td><img src="screenshots/RenovoDocProjectDashboardOverviewRoomsDarkMode.png" width="360"/></td>
+</tr>
+<tr>
+<td align="center"><strong>Kanban Board</strong></td>
+<td align="center"><strong>Kanban Board</strong></td>
+</tr>
+<tr>
+<td><img src="screenshots/RenovoDocTodoKanbanBoardLightMode.png" width="360"/></td>
+<td><img src="screenshots/RenovoDocTodoKanbanBoardDarkMode.png" width="360"/></td>
+</tr>
+<tr>
+<td align="center"><strong>Todo Detail — Photos & Comments</strong></td>
+<td align="center"><strong>Todo Detail — Photos & Comments</strong></td>
+</tr>
+<tr>
+<td><img src="screenshots/RenovoDocTodoDetailViewWithPhotosAndCommentsLightMode.png" width="360"/></td>
+<td><img src="screenshots/RenovoDocTodoDetailViewWithPhotosAndCommentsDarkMode.png" width="360"/></td>
+</tr>
+<tr>
+<td align="center"><strong>Material & Bills — Room View</strong></td>
+<td align="center"><strong>Material & Bills — Room View</strong></td>
+</tr>
+<tr>
+<td><img src="screenshots/RenovoDocMaterialsAndBillsRoomViewLightMode.png" width="360"/></td>
+<td><img src="screenshots/RenovoDocMaterialsAndBillsRoomViewDarkMode.png" width="360"/></td>
+</tr>
+<tr>
+<td align="center"><strong>PDF Report Options</strong></td>
+<td align="center"><strong>PDF Report Options</strong></td>
+</tr>
+<tr>
+<td><img src="screenshots/RenovoDocGenerateReportFromProjectOrRoomsLightMode.png" width="360"/></td>
+<td><img src="screenshots/RenovoDocGenerateReportFromProjectOrRoomsDarkMode.png" width="360"/></td>
+</tr>
+<tr>
+<td align="center"><strong>Google Drive Sync</strong></td>
+<td align="center"><strong>Google Drive Sync</strong></td>
+</tr>
+<tr>
+<td><img src="screenshots/RenovoDocGoogleDriveSyncConnectedLightMode.png" width="360"/></td>
+<td><img src="screenshots/RenovoDocGoogleDriveSyncConnectedDarkMode.png" width="360"/></td>
+</tr>
+<tr>
+<td align="center"><strong>Appearance & Currency</strong></td>
+<td align="center"><strong>Appearance & Currency</strong></td>
+</tr>
+<tr>
+<td><img src="screenshots/RenovoDocAppearanceWindowLightMode.png" width="360"/></td>
+<td><img src="screenshots/RenovoDocAppearanceWindowDarkMode.png" width="360"/></td>
+</tr>
+</table>
+
 ## Free And Pro
 
 RenovoDoc can run in Free mode or Pro mode.
