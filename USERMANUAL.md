@@ -125,7 +125,7 @@ Fill in:
 | Description | Optional markdown notes about the task |
 | Status | Initial kanban column (e.g. Open) |
 
-~~~### Kanban Board
+### Kanban Board
 
 The kanban board shows todos as cards organized by status column. Common statuses: `Open`, `In Progress`, `Done`.
 
